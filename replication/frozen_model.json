@@ -1,0 +1,59 @@
+{
+ "frozen": "2026-12-26T21:39:17.091490",
+ "predictor": "z(cv_all) over post-task epochs, clipped +-5",
+ "outcome": "z over post-task epochs",
+ "fit_on": [
+  "dda5fc59",
+  "034e726f",
+  "51e53aff",
+  "58b1e920",
+  "15b69921",
+  "ecb5520d",
+  "0deb75fb",
+  "ebce500b",
+  "821f1883",
+  "fc43390d",
+  "4aa1d525",
+  "ff4187b5",
+  "81a78eac",
+  "57b5ae8f",
+  "537677fe",
+  "86b6ba67"
+ ],
+ "mice": [
+  "CSHL045",
+  "CSHL051",
+  "CSHL053",
+  "CSHL059",
+  "CSH_ZAD_026",
+  "MFD_07",
+  "MFD_09",
+  "NYU-45",
+  "NYU-47",
+  "ZFM-01936",
+  "ZM_2241",
+  "ibl_witten_29"
+ ],
+ "coef": {
+  "lzc12": {
+   "intercept": -0.17142421864406365,
+   "slope": -0.5588082246848733
+  },
+  "lzc4": {
+   "intercept": -0.19123190030594459,
+   "slope": -0.5251383924953732
+  },
+  "slope": {
+   "intercept": -0.20991171758294785,
+   "slope": -0.5028547533385244
+  },
+  "bip12": {
+   "intercept": -0.12832582750767735,
+   "slope": -0.6016437102476677
+  },
+  "pnorm": {
+   "intercept": -0.0509583227623502,
+   "slope": -0.22901165928210832
+  }
+ }
+}

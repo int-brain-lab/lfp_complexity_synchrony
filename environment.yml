@@ -1,0 +1,18 @@
+name: lfp_complexity
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - tectonic          # compiles the manuscript
+  - pip:
+      - numpy
+      - scipy
+      - pandas
+      - matplotlib
+      - scikit-learn
+      - numba
+      - h5py
+      - iblatlas
+      - ONE-api
+      - ibllib
+      - lfpack>=1.2   # reads the v05 LFP file
